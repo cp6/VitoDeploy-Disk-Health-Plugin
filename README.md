@@ -1,4 +1,4 @@
-# Disk Health & Mounts for VitoDeploy
+# Disk Health & Mounts for Vito Deploy
 
 One independent VitoDeploy server feature for checking expected mounts, finding large directories, and previewing cleanup candidates. No HetrixTools dependency. The plugin does not delete files, elevate privileges, mount disks, or change remote configuration.
 
