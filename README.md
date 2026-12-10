@@ -2,6 +2,22 @@
 
 One independent VitoDeploy server feature for checking expected mounts, finding large directories, and previewing cleanup candidates. No HetrixTools dependency. The plugin does not delete files, elevate privileges, mount disks, or change remote configuration.
 
+## Screenshots
+
+Captured in VitoDeploy with server identifiers, storage sources, and private paths masked.
+
+### Mount guard
+
+View the detected filesystems and distinguish an automount from an active mount.
+
+![Mount guard showing local, automount and NFS entries with identifying details redacted](docs/screenshots/mount-guard.jpg)
+
+### Disk usage
+
+See free space, inode counts, and the largest directories in the selected path.
+
+![Disk usage scan showing capacity, inodes and ranked directory sizes with private paths redacted](docs/screenshots/disk-usage.jpg)
+
 ## Install from GitHub
 
 In VitoDeploy, open **Admin > Plugins > Install** and enter https://github.com/cp6/VitoDeploy-Disk-Health-Plugin. Enable **Disk Health & Mounts** under **Installed**, then open the feature from a server's **Features** tab.
